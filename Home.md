@@ -4,7 +4,7 @@ Retail Clerk '89 is my first attempt to code a Sega Genesis game and there are t
 * Game loop
 * ROM map
 * Scene definition
-* Adding new NPCs
+* [Adding new NPCs](https://github.com/huguesjohnson/RetailClerk89/wiki/Adding-new-NPCs)
 
 # Roadmap
 Someday this will be a fully playable game with a mostly cohesive story. Here are the planned steps to get there..
