@@ -1,0 +1,14 @@
+# Technical Notes
+Retail Clerk '89 is my first attempt to code a Sega Genesis game and there are tons of mistakes and oddities. There are far too many for me to remember so I have to write them down somewhere. Also if anyone were to try using this code for a different game this is the stuff most likely to trip them up..
+* Build tooling
+* Game loop
+* ROM map
+* Scene definition
+* Adding new NPCs
+
+# Roadmap
+Someday this will be a fully playable game with a mostly cohesive story. Here are the planned steps to get there..
+* Mall Walker Demo
+* Story Demo
+* Final Demo
+* Version 1.0
