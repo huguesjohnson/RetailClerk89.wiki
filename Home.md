@@ -2,7 +2,7 @@
 Retail Clerk '89 is my first attempt to code a Sega Genesis game and there are tons of mistakes and oddities. There are far too many for me to remember so I have to write them down somewhere. Also if anyone were to try using this code for a different game this is the stuff most likely to trip them up..
 * Build tooling
 * Game loop
-* ROM map
+* [ROM map](https://github.com/huguesjohnson/RetailClerk89/wiki/ROM-Map)
 * [Scene data structure](https://github.com/huguesjohnson/RetailClerk89/wiki/Scene-data-structure)
 * [Adding new NPCs](https://github.com/huguesjohnson/RetailClerk89/wiki/Adding-new-NPCs)
 
