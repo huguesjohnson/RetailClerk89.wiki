@@ -14,7 +14,7 @@ This code is hard-wired to having all the characters be 16x32. Supporting other 
 
 1. Down frame 0,1,2
 1. Up frame 0,1,2
-1. Left frame 0,1,2[data_CharacterDefinitions](https://github.com/huguesjohnson/RetailClerk89/tree/master/src)
+1. Left frame 0,1,2
 1. Right frame 0,1.2
 
 This code is also hard-wired to 3 frames per direction. Same disclaimer as above.
