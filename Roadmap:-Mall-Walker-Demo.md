@@ -9,14 +9,14 @@
 
 [x] Better scene transitions - fade-out/fade-in effect would be neat
 
-[ ] Status / inventory screen or dialog (full screen status screen requires the ability to redraw scenes while retaining sprite positions)
+[x] Status / inventory screen or dialog (full screen status screen requires the ability to redraw scenes while retaining sprite positions)
 
 
 **Game script**
 
 [x] Transitions to Day 2
 
-[ ] Day 2 plot events
+[x] Day 2 plot events
 
 [x] Minimal dialog with each NPC
 
@@ -24,8 +24,8 @@
 
 **Build tooling**
 
-[ ] Batch script to rebuild all sprites - would save all kinds of time if/when sprites are updated
+[x] Batch script to rebuild all sprites - would save all kinds of time if/when sprites are updated
 
 **Bugs**
 
-[ ] Side entrances don’t always match store interior
+[x] Side entrances don’t always match store interior
