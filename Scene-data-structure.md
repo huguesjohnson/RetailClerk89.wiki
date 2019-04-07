@@ -1,4 +1,4 @@
-The scene data structure is used to draw locations and intro/transition screens. See the [scenes directory](https://github.com/huguesjohnson/RetailClerk89/tree/master/src/scenes) fir examples.
+The scene data structure is used to draw locations and intro/transition screens. See the [scenes directory](https://github.com/huguesjohnson/RetailClerk89/tree/master/src/scenes) for examples.
 
 The first entry is a word with the scene ID:
 
@@ -152,10 +152,12 @@ Example:
 
 `dc.w	(NPCMovementScene0BEnd-NPCMovementScene0BStart-1)	; pattern length`
 
+In LoadScene [LoadScene](https://github.com/huguesjohnson/RetailClerk89/blob/master/src/sub_LoadScene.X68) there is a lookup to MEM_NPC_LOCATIONS to determine which NPCs should be loaded into these slots.
+
 The last long value defines the address of the background music for the scene. A value of $00000000 means there is no background music for the scene.
 
 Examples:
 
-dc.l	BGM_XXX	; location of background music
+`dc.l	BGM_XXX	; location of background music
 
-dc.l	$00000000 ; no background music
+`dc.l	$00000000 ; no background music
