@@ -158,6 +158,6 @@ The last long value defines the address of the background music for the scene. A
 
 Examples:
 
-`dc.l	BGM_XXX	; location of background music
+`dc.l	BGM_XXX	; location of background music`
 
-`dc.l	$00000000 ; no background music
+`dc.l	0000000 ; no background music`
