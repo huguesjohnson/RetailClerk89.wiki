@@ -1,4 +1,4 @@
-Here's the order of everything in the assembled ROM:
+Here's the order of everything in the assembled ROM: 
 
 **[$000000-$000272] - Initialization and header**
 
@@ -57,3 +57,5 @@ Here's the order of everything in the assembled ROM:
 3. [Tiles](https://github.com/huguesjohnson/RetailClerk89/blob/master/src/inc_Tiles.X68)
 
 **[$3FE792-$3FFFFF] - Instruments**
+
+The effective limit on Genesis ROM size is $3FFFFF and this project is setup to build a ROM that size. This results in a lot of empty space in the ROM, consider it reserved space for future resources.
