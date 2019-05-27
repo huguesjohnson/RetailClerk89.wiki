@@ -9,6 +9,5 @@ Retail Clerk '89 is my first attempt to code a Sega Genesis game and there are t
 # Roadmap
 Someday this will be a fully playable game with a mostly cohesive story. Here are the planned steps to get there..
 * [Mall Walker Demo](https://github.com/huguesjohnson/RetailClerk89/wiki/Roadmap:-Mall-Walker-Demo)
-* Story Demo
-* Final Demo
-* Version 1.0
+* Story Demo [planned for June/July 2019 or whenever it's done]
+* v1.0 Demo [planned for Black Friday 2019 or whenever it's done]
